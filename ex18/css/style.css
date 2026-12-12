@@ -1,0 +1,139 @@
+:root {
+    --cam: #E65100;
+    --xanh: #2E7D32;
+    --nen-trang: #fffdf7;
+    --nen-khoi: #f4fbf4;
+    --chu: #222;
+    --chu-phu: #666;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--nen-trang);
+    color: var(--chu);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.trang {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 28px 24px 40px;
+}
+
+.bai-viet h1 {
+    margin: 0 0 14px;
+    color: var(--cam);
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.bai-viet h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.doan-van p {
+    margin: 0 0 14px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.doan-van p:first-of-type::first-letter {
+    float: left;
+    margin: 8px 8px 0 0;
+    color: var(--cam);
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+}
+
+.anh-hoa {
+    margin: 6px 0 0;
+    text-align: center;
+}
+
+.anh-hoa img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.anh-hoa figcaption {
+    margin-top: 6px;
+    color: var(--chu-phu);
+    font-size: 14px;
+    font-style: italic;
+}
+
+.huong-vi {
+    margin-top: 20px;
+    padding: 18px 28px;
+    background: var(--nen-khoi);
+    border: 2px solid var(--xanh);
+    border-radius: 8px;
+}
+
+.huong-vi h2 {
+    margin: 0 0 10px;
+    color: var(--xanh);
+    font-size: 22px;
+    font-style: italic;
+}
+
+.huong-vi ul {
+    columns: 2;
+    column-gap: 40px;
+    margin: 0;
+    padding-left: 24px;
+    list-style: disc;
+}
+
+.huong-vi li {
+    break-inside: avoid;
+    padding: 4px 0;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .anh-hoa {
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    .huong-vi {
+        padding: 16px;
+    }
+
+    .huong-vi ul {
+        columns: 1;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --cam: #ffab70;
+        --xanh: #81c784;
+        --nen-trang: #1b1a17;
+        --nen-khoi: #1e2a20;
+        --chu: #eceae4;
+        --chu-phu: #b8b4aa;
+    }
+}
