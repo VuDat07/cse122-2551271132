@@ -1,0 +1,97 @@
+:root {
+    --vang: #C9A227;
+    --cam: #E07B00;
+    --do: #C62828;
+    --chu: #222;
+    --chu-phu: #666;
+    --nen-trang: #FFFFFF;
+    --bo-goc: 8px;
+    --co-tieu-de: 28px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--nen-trang);
+    color: var(--chu);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.trang {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.anh-doi-cat {
+    margin: 0;
+}
+
+.anh-doi-cat img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--bo-goc);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.anh-doi-cat figcaption {
+    margin-top: 10px;
+    color: var(--chu-phu);
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+}
+
+.noi-dung h1 {
+    margin: 0 0 14px;
+    color: var(--vang);
+    font-size: var(--co-tieu-de);
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.3), 3px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.khung-chu {
+    padding: 14px 28px;
+    border: 2px dashed var(--cam);
+    border-radius: var(--bo-goc);
+}
+
+.khung-chu p {
+    margin: 12px 0;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.nhan-manh {
+    color: var(--do);
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .trang {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .khung-chu {
+        padding: 8px 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --vang: #e6c04a;
+        --do: #ff8a80;
+        --chu: #eceae4;
+        --chu-phu: #b8b4aa;
+        --nen-trang: #1b1a17;
+    }
+}
