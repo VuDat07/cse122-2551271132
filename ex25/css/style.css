@@ -1,0 +1,60 @@
+:root {
+    --nen-trang: #f6f7f8;
+    --nen-khoi: #ffffff;
+    --cao-anh: 180px;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
+.bg-white {
+    background-color: var(--nen-khoi);
+}
+
+.navbar > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-img-top {
+    height: var(--cao-anh);
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+@media (max-width: 575.98px) {
+    .container .p-7 {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .container .fs-3xl {
+        font-size: 1.75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+        --nen-khoi: #1a1e22;
+    }
+}
