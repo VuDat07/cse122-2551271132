@@ -1,0 +1,30 @@
+:root {
+    --rong-form: 720px;
+    --nen-trang: #f6f7f8;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
+.club-card {
+    max-width: var(--rong-form);
+}
+
+@media (max-width: 480px) {
+    #frmClb .text-end {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #frmClb .text-end button {
+        flex: 1;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+    }
+}
