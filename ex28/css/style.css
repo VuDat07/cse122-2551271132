@@ -1,0 +1,37 @@
+:root {
+    --rong-trang: 900px;
+    --cao-anh: 360px;
+    --nen-trang: #f6f7f8;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
+.container {
+    max-width: var(--rong-trang);
+}
+
+.carousel-item img {
+    height: var(--cao-anh);
+    object-fit: cover;
+}
+
+.nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+@media (max-width: 576px) {
+    :root {
+        --cao-anh: 260px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+    }
+}
