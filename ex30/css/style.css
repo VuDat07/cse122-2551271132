@@ -1,0 +1,63 @@
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --nen-trang: #f6f7f8;
+    --nen-khoi: #ffffff;
+    --nen-sidebar: #171a1d;
+}
+
+.bg-1 {
+    background-color: var(--nen-trang);
+}
+
+.bg-white {
+    background-color: var(--nen-khoi);
+}
+
+.sidebar {
+    flex-shrink: 0;
+    width: var(--sidebar-width);
+    background-color: var(--nen-sidebar);
+}
+
+.sidebar .nav-link {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.sidebar .nav-link:not(.active):hover,
+.sidebar .nav-link:not(.active):focus-visible {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.sidebar .nav-link:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+.progress {
+    --bs-progress-height: var(--progress-height);
+    height: var(--progress-height);
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+    }
+
+    .row.min-vh-100 {
+        align-content: flex-start;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f1214;
+        --nen-khoi: #1a1e22;
+        --nen-sidebar: #1a1e22;
+    }
+}
